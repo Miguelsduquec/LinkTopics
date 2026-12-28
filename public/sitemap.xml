@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.linktopics.me/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.linktopics.me/blog</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -418,6 +418,11 @@
   <url>
     <loc>https://www.linktopics.me/blog/audit-profile-tips-fast</loc>
     <lastmod>2026-07-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.linktopics.me/blog/audit-reaction-posts</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1461,6 +1466,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.linktopics.me/blog/company-posts-filter-template</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.linktopics.me/blog/company-posts-fix-for-consultants</loc>
     <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
@@ -1513,6 +1523,11 @@
   <url>
     <loc>https://www.linktopics.me/blog/consultants-feed-cleanup</loc>
     <lastmod>2026-05-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.linktopics.me/blog/consultants-feed-rules</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -2153,6 +2168,11 @@
   <url>
     <loc>https://www.linktopics.me/blog/declutter-viral-posts-fast</loc>
     <lastmod>2026-11-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.linktopics.me/blog/declutter-viral-posts-in-2027</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -3386,6 +3406,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.linktopics.me/blog/hide-generic-advice-in-2027</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.linktopics.me/blog/hide-hiring-posts-for-coaches</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
@@ -4511,6 +4536,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.linktopics.me/blog/linktopics-not-working-step-by-step</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.linktopics.me/blog/linktopics-vs-ad-blockers</loc>
     <lastmod>2026-11-17</lastmod>
     <priority>0.8</priority>
@@ -4683,6 +4713,11 @@
   <url>
     <loc>https://www.linktopics.me/blog/manage-recruiter-noise-for-students</loc>
     <lastmod>2026-08-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.linktopics.me/blog/manage-remote-teams-feed-noise</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -5253,6 +5288,11 @@
   <url>
     <loc>https://www.linktopics.me/blog/outreach-noise-strategy-for-managers</loc>
     <lastmod>2026-09-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.linktopics.me/blog/pms-feed-audit</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -6363,6 +6403,11 @@
   <url>
     <loc>https://www.linktopics.me/blog/remove-liked-posts-for-founders</loc>
     <lastmod>2026-06-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.linktopics.me/blog/remove-liked-posts-for-work</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -7731,6 +7776,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.linktopics.me/blog/use-linkedin-with-focus-privately</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.linktopics.me/blog/use-linkedin-with-focus-safely</loc>
     <lastmod>2026-10-23</lastmod>
     <priority>0.8</priority>
@@ -8062,12 +8112,12 @@
   </url>
   <url>
     <loc>https://www.linktopics.me/privacy-policy</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.linktopics.me/tos</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
 </urlset>
